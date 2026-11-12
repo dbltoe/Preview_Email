@@ -3,6 +3,20 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [3.0.5] — 2026-11-11
+
+### Changed
+
+- **License: GNU General Public License, version 3** (was version 2).
+- **readme.html is replaced by README.md.** The ReadMe button in Plugin
+  Manager opens it inside the admin, for superusers only, in its own window
+  (`index.php?cmd=preview_email_readme`); it is no longer a public file under
+  `zc_plugins/`. The same README.md is at the root of the download.
+- Nothing changes on the Tools > Preview Email page or in the emails it shows.
+
+Upgrading: put the v3.0.5 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager.
+
 ## [3.0.4] — 2026-10-06
 
 ### Added

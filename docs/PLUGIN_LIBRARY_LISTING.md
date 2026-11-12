@@ -39,10 +39,12 @@ What is listed:
 
 A store with no orders, customers, products or coupons yet gets invented sample data instead of an error. Nothing is configured and no table is created; Plugin Manager installs one menu entry and removes it on uninstall.
 
-Preview Email 1.x and 2.x were written by Scott C. Wilson (That Software Guy). Version 3.0.0 is a rewrite as an encapsulated plugin by My Zen Cart Host (dbltoe), keeping the name, the purpose and the sample-data approach. Both are GPL-2.0.
+Version 3 is a rewrite of Preview Email 1.x and 2.x as an encapsulated plugin, keeping the name, the purpose and the sample-data approach.
+
+Author: My Zen Cart Host (dbltoe). GNU General Public License v3.0.
 
 **Installation (Short Form for the Listing):**
 
-Upload zc_plugins/PreviewEmail/ into your store's zc_plugins/ directory, then Modules > Plugin Manager > Preview Email > Install. The page is at Tools > Preview Email. Upgrading from 1.x/2.x: install 3.0.0 (it removes the old menu row), then delete the old files from your admin directory; the readme lists them.
+Upload zc_plugins/PreviewEmail/ into your store's zc_plugins/ directory, then Modules > Plugin Manager > Preview Email > Install. The page is at Tools > Preview Email. Upgrading from 1.x/2.x: install 3.0.0 (it removes the old menu row), then delete the old files from your admin directory; README.md lists them, and a superuser can open it from the ReadMe button in the Plugin Manager panel.
 
 **Note on the Name:** 3.0.0 is submitted as an update to the existing "Preview Email" listing (vb2220, swguy, v2.1) rather than as a new plugin, per John, 2026-09-09. The manifest carries pluginId 2220 and the thread permalink already.
