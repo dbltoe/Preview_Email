@@ -41,7 +41,7 @@ A store with no orders, customers, products or coupons yet gets invented sample 
 
 Version 3 is a rewrite of Preview Email 1.x and 2.x as an encapsulated plugin, keeping the name, the purpose and the sample-data approach.
 
-Author: My Zen Cart Host (dbltoe). GNU General Public License v3.0.
+Author: My Zen Cart Host (dbltoe). GNU General Public License v2.0.
 
 **Installation (Short Form for the Listing):**
 

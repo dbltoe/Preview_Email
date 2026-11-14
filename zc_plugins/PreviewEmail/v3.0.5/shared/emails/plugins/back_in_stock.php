@@ -7,7 +7,7 @@
  * Listed only when a store has email_template_back_in_stock_notification.html.
  *
  * @package  PreviewEmail
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 if (!defined('IS_ADMIN_FLAG')) {

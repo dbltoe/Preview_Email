@@ -1,6 +1,6 @@
 # Preview Email
 
-Version 3.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 3.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 See every email your store can send, as HTML or as plain text, and send yourself a test of any of them.
 
@@ -126,8 +126,8 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/Preview_Ema
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.5 moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 3.0.5 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Preview Email is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Preview Email is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
