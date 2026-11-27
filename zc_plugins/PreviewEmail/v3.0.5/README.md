@@ -124,6 +124,13 @@ Version 3 is not a revision of the 1.x and 2.x code; it's a new plugin written f
 
 Source, issues and releases are on GitHub (https://github.com/dbltoe/Preview_Email). Questions and problem reports for every version go to the Zen Cart forum support thread (https://www.zen-cart.com/threads/201011?page=1#post-1286460), which is also linked from the plugin's Plugin Manager panel.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 3.0.5 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
