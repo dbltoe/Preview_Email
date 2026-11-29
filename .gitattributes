@@ -3,3 +3,4 @@
 # the package and tripped the tests.
 * text=auto eol=lf
 *.png binary
+tests             export-ignore
