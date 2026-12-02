@@ -1,6 +1,6 @@
 # Preview Email
 
-Version 3.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 3.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 See every email your store can send, as HTML or as plain text, and send yourself a test of any of them.
 
