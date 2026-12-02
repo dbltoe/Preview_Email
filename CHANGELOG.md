@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
-## [3.0.5] — 2026-11-11
+## [3.0.5] — 2026-12-02
 
 ### Changed
 
@@ -12,6 +12,8 @@ All notable changes to this project are recorded here. This project follows
   (`index.php?cmd=preview_email_readme`); it is no longer a public file under
   `zc_plugins/`. The same README.md is at the root of the download.
 - Nothing changes on the Tools > Preview Email page or in the emails it shows.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 Upgrading: put the v3.0.5 folder beside the old one and click **Upgrade** in
 Admin > Modules > Plugin Manager.

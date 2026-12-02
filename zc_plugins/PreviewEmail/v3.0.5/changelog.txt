@@ -1,10 +1,12 @@
 Preview Email - changelog
 
-v3.0.5 (2026-11-11)
+v3.0.5 (2026-12-02)
 - readme.html is replaced by README.md. The ReadMe button in Plugin Manager
   opens it inside the admin, for superusers only, in its own window; it is no
   longer a public file under zc_plugins/.
 - Nothing changes on the Tools > Preview Email page or in the emails it shows.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 Upgrading: put the v3.0.5 folder beside the old one and click Upgrade in
 Admin > Modules > Plugin Manager.
