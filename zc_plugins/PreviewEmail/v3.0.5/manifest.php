@@ -79,7 +79,7 @@ return [
     // to be right the FIRST time a store installs the plugin: on v1.5.8/
     // v2.0/v2.1 the row keeps whatever the original INSERT put there.
     'pluginId' => 2220,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $previewEmailGithubUrl,
     'pluginGroups' => [],
