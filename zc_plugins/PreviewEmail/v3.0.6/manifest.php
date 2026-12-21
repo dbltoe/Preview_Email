@@ -63,7 +63,7 @@ $previewEmailLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v3.0.5',
+    'pluginVersion' => 'v3.0.6',
     'pluginName' => 'Preview Email',
     'pluginDescription' =>
         'See every email your store can send, built from your own recent customers, orders and '
@@ -79,7 +79,7 @@ return [
     // to be right the FIRST time a store installs the plugin: on v1.5.8/
     // v2.0/v2.1 the row keeps whatever the original INSERT put there.
     'pluginId' => 2220,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $previewEmailGithubUrl,
     'pluginGroups' => [],

@@ -3,6 +3,16 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [3.0.6] — 2026-12-20
+
+### Changed
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- No other changes.
+
+Upgrading: put the v3.0.6 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager.
+
 ## [3.0.5] — 2026-12-02
 
 ### Changed
