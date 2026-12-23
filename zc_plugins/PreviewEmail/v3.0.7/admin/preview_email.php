@@ -206,7 +206,10 @@ $previewEmailFormAction = zen_href_link(FILENAME_PREVIEW_EMAIL, '', 'SSL');
 .pe-table .pe-fallback{color:#8a6d00}
 .pe-table .pe-css{display:block;color:#555;margin-top:2px}
 .pe-table .pe-na{color:#a40000;font-size:12px;display:block}
-.pe-actions{white-space:nowrap}
+/* The buttons wrap inside their column. A row with a fourth button (Order
+   Confirmation's HTML (Exact), or one another plugin adds) would otherwise
+   run past the right edge of the table. */
+.pe-actions{white-space:normal}
 .pe-actions button{margin:0 4px 4px 0}
 .pe-send{margin:0 0 18px;padding:10px 12px;border:1px solid #d8dee4;border-radius:4px;background:#fafbfc}
 .pe-send label{margin-right:12px}

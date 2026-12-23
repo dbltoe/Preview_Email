@@ -1,6 +1,6 @@
 # Preview Email
 
-Version 3.0.6 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 3.0.7 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 See every email your store can send, as HTML or as plain text, and send yourself a test of any of them.
 
@@ -19,7 +19,7 @@ Sample data comes from the store: a customer from the last twenty, an order from
 
 ## Installing
 
-1. Upload the `zc_plugins/PreviewEmail/` directory into your store's `zc_plugins/` directory, so that `zc_plugins/PreviewEmail/v3.0.6/manifest.php` exists on the server.
+1. Upload the `zc_plugins/PreviewEmail/` directory into your store's `zc_plugins/` directory, so that `zc_plugins/PreviewEmail/v3.0.7/manifest.php` exists on the server.
 2. Open **Modules → Plugin Manager**, select Preview Email and press **Install**.
 3. The page is at **Tools → Preview Email**.
 
@@ -42,7 +42,7 @@ Keep `custom_preview_email.php` if you customized it; 3.x still calls `preview_e
 
 ## Upgrading From an Earlier 3.x
 
-Upload the new version directory alongside the old one, so that `zc_plugins/PreviewEmail/v3.0.6/` sits next to it, then in Plugin Manager select Preview Email and press **Upgrade**. After it reports success, delete the old version directory.
+Upload the new version directory alongside the old one, so that `zc_plugins/PreviewEmail/v3.0.7/` sits next to it, then in Plugin Manager select Preview Email and press **Upgrade**. After it reports success, delete the old version directory.
 
 ## The Page
 
@@ -133,7 +133,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.5 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager. Version 3.0.6 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the manifest's list of supported versions.
+See `CHANGELOG.md`. Version 3.0.5 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager. Version 3.0.6 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the manifest's list of supported versions. Version 3.0.7 fixes the Send Test button on the Order Confirmation row, which ran past the right edge of the page.
 
 ## License
 

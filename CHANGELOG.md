@@ -3,6 +3,18 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [3.0.7] — 2026-12-22
+
+### Fixed
+
+- **Send Test on the Order Confirmation row ran past the right edge of the
+  page.** That row has a fourth button, HTML (Exact), and the buttons were
+  set never to wrap. They now wrap onto a second line inside their column.
+  Thanks to oldngrey for the report.
+
+Upgrading: put the v3.0.7 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager.
+
 ## [3.0.6] — 2026-12-20
 
 ### Changed
