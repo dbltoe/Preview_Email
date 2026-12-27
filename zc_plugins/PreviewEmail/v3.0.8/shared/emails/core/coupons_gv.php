@@ -186,6 +186,15 @@ return [
         'page_base' => 'gv_send',
         'available' => $previewEmailGvAvailable,
         'build' => static function (array $def) use ($previewEmailCurrencies): array {
+            // lang.gv_send.php builds its page headings from GV_FAQ, which only the main
+            // storefront language file defines. Admin never loads that file, so GV_FAQ is
+            // undefined here and including gv_send fatals on PHP 8 when you test "Gift
+            // Certificate Sent by a Customer" (reported by Scott Wilson). TEXT_GV_NAME is
+            // already defined in admin (lang.gv_name.php), so derive GV_FAQ from it exactly
+            // as core does, before the file that needs it is loaded.
+            if (!defined('GV_FAQ')) {
+                define('GV_FAQ', preview_email_const('TEXT_GV_NAME', 'Gift Certificate') . ' FAQ');
+            }
             preview_email_load_catalog_language('gv_send');
             preview_email_load_catalog_language('english');
             $currencies = $previewEmailCurrencies();

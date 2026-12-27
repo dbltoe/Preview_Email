@@ -63,7 +63,7 @@ $previewEmailLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v3.0.7',
+    'pluginVersion' => 'v3.0.8',
     'pluginName' => 'Preview Email',
     'pluginDescription' =>
         'See every email your store can send, built from your own recent customers, orders and '

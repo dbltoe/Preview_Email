@@ -25,6 +25,15 @@ return [
         'build' => static function (array $def): array {
             global $db;
             preview_email_load_catalog_language('create_account');
+            // Zen Cart 2.0.0 moved the welcome-email text (EMAIL_WELCOME, EMAIL_TEXT,
+            // EMAIL_CONTACT, EMAIL_GV_CLOSURE and the coupon/GV incentive strings) out of
+            // the create_account page language and into this module language file. Without
+            // it, on 2.x/3.0 EMAIL_WELCOME and EMAIL_TEXT fall back to placeholder text that
+            // reads as a doubled welcome. 1.5.x keeps them in create_account above, so
+            // define-once means whichever release's file is present wins and the other is
+            // simply not found. (TEXT_GV_NAME/TEXT_GV_REDEEM, which this file references at
+            // include time, are already defined in admin by lang.gv_name.php.)
+            preview_email_load_catalog_language('create_account_send_email', 'modules');
             preview_email_load_catalog_language('email_extras');
             preview_email_load_catalog_language('english');
             $customer = preview_email_sample_customer();

@@ -1,5 +1,24 @@
 Preview Email - changelog
 
+v3.0.8 (2026-12-27)
+- Fixed: the Welcome (New Account) preview showed placeholder text instead of
+  the store's real welcome message. Zen Cart 2.0.0 moved the welcome email's
+  wording (the welcome line, the account-benefits list and the contact line)
+  out of the create-account page language file and into a module language file
+  the admin does not load, so on 2.x and 3.0 the preview fell back to a bare
+  "Welcome" and "Welcome to our store." It now loads that module language file,
+  so the preview shows the store's real welcome text. Reported by Scott C.
+  Wilson.
+- Fixed: the Gift Certificate Sent by a Customer preview errored on PHP 8. That
+  email's language file builds its heading from GV_FAQ, a constant only the
+  storefront defines and the admin never loads, so opening the preview hit an
+  undefined constant, which is a fatal error on PHP 8. The constant is now set
+  from the store's gift-certificate name before the language file loads, the
+  same way core builds it. Reported by Scott C. Wilson.
+
+Upgrading: put the v3.0.8 folder beside the old one and click Upgrade in
+Admin > Modules > Plugin Manager.
+
 v3.0.7 (2026-12-22)
 - Fixed: Send Test on the Order Confirmation row ran past the right edge of
   the page. That row has a fourth button, HTML (Exact), and the buttons were
