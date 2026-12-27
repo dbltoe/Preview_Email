@@ -1,5 +1,16 @@
 Preview Email - changelog
 
+v3.0.9 (2026-12-27)
+- Fixed: the gift certificate previews (Gift Certificate Mailing, its store copy,
+  and Released From the Queue) showed the literal %TEXT_GV_NAME% placeholder
+  instead of the gift-certificate name. Zen Cart expands that token to your
+  gift-certificate name (TEXT_GV_NAME, "Gift Certificate" by default) when it
+  loads a language file; the preview now does the same, so these previews read
+  the way the sent email does. Reported by Scott C. Wilson.
+
+Upgrading: put the v3.0.9 folder beside the old one and click Upgrade in
+Admin > Modules > Plugin Manager.
+
 v3.0.8 (2026-12-27)
 - Fixed: the Welcome (New Account) preview showed placeholder text instead of
   the store's real welcome message. Zen Cart 2.0.0 moved the welcome email's

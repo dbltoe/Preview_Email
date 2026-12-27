@@ -3,6 +3,22 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [3.0.9] — 2026-12-27
+
+### Fixed
+
+- **The gift certificate previews showed `%TEXT_GV_NAME%` instead of the
+  gift-certificate name.** The Gift Certificate Mailing, its store copy, and the
+  Released From the Queue previews printed the literal `%TEXT_GV_NAME%`
+  placeholder. Zen Cart expands that token to your gift-certificate name (set by
+  `TEXT_GV_NAME`, "Gift Certificate" by default) as it loads a language file; the
+  preview's own language loader did not, so the token survived and `sprintf`
+  collapsed the `%%` to a single `%`. The loader now performs the same expansion,
+  so these previews read the way the sent email does. Reported by Scott C. Wilson.
+
+Upgrading: put the v3.0.9 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager.
+
 ## [3.0.8] — 2026-12-27
 
 ### Fixed

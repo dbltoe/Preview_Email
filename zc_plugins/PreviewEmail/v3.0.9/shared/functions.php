@@ -366,9 +366,27 @@ function preview_email_define_from_array_file(string $file): void
         return;
     }
     foreach ($define as $key => $value) {
-        if (is_string($key) && $key !== '' && !defined($key) && (is_scalar($value) || $value === null)) {
-            define($key, $value);
+        if (!is_string($key) || $key === '' || defined($key) || !(is_scalar($value) || $value === null)) {
+            continue;
         }
+        // Core's ArraysLanguageLoader replaces every %%NAME%% token in a language
+        // value with the value of NAME before defining the constant -- this is how a
+        // store renames "Gift Certificate" everywhere through TEXT_GV_NAME. The admin
+        // gift-certificate language strings carry %%TEXT_GV_NAME%%; without this the
+        // token survives and sprintf() in the builders collapses the %% into a literal
+        // %TEXT_GV_NAME% (reported by Scott Wilson). Same regex core uses; the name is
+        // taken from this file's array first (as core does), then any defined constant,
+        // so TEXT_GV_NAME, loaded by admin from lang.gv_name.php, is found.
+        if (is_string($value) && strpos($value, '%%') !== false) {
+            $value = preg_replace_callback('/%{2}([^%]+)%{2}/', static function (array $m) use ($define) {
+                $name = $m[1];
+                if (array_key_exists($name, $define) && is_scalar($define[$name])) {
+                    return (string)$define[$name];
+                }
+                return defined($name) ? (string)constant($name) : $m[0];
+            }, $value);
+        }
+        define($key, $value);
     }
 }
 
